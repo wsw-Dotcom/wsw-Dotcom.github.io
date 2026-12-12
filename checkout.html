@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf4">
+  <title>Your cart | Crave & Go</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">🍜</span><span>Crave <b>& Go</b></span></a>
+    <div class="address"><span>⌖</span><div><small>DELIVERING TO</small><strong>88 Starlight Avenue, Hangzhou</strong></div></div>
+    <nav aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="menu.html">Menu</a>
+      <a class="nav-link cart-link active" href="checkout.html">Cart <span class="nav-count" data-cart-count>0</span></a>
+    </nav>
+  </header>
+
+  <main class="page checkout-page">
+    <div class="breadcrumbs"><a href="index.html">Home</a><span>›</span><a href="menu.html">Menu</a><span>›</span><span>Your cart</span></div>
+    <div class="checkout-heading"><div><span class="eyebrow dark-eyebrow">JUST A FEW MORE CLICKS</span><h1>Your order</h1><p>Review your food and delivery details before placing your order.</p></div><div class="step-indicator"><span class="step done">1</span><i></i><span class="step done">2</span><i></i><span class="step current">3</span></div></div>
+    <div class="checkout-layout">
+      <section class="panel order-panel">
+        <div class="panel-heading"><div><span class="panel-icon">🛍️</span><h2>Order summary</h2></div><a class="text-link" href="menu.html">Add more items</a></div>
+        <div id="cartItems" class="cart-items"></div>
+        <div id="emptyCart" class="empty-cart" hidden><span>🛒</span><h3>Your cart is waiting</h3><p>Find something delicious to make it happy.</p><a class="button button-dark" href="menu.html">Browse the menu</a></div>
+        <div class="cost-breakdown"><div><span>Subtotal</span><strong id="subtotal">¥0.00</strong></div><div><span>Delivery fee</span><strong id="deliveryFee">¥0.00</strong></div><div class="grand-total"><span>Total</span><strong id="grandTotal">¥0.00</strong></div></div>
+      </section>
+      <section class="panel delivery-panel">
+        <div class="panel-heading"><div><span class="panel-icon">📍</span><h2>Delivery details</h2></div><span class="estimated">⏱ About 25 min</span></div>
+        <form id="orderForm">
+          <label class="field-label" for="name">Your name</label><input class="form-field" id="name" name="name" placeholder="e.g. Alex Chen" required>
+          <label class="field-label" for="phone">Phone number</label><input class="form-field" id="phone" name="phone" type="tel" placeholder="e.g. 138 0000 0000" required>
+          <label class="field-label" for="address">Delivery address</label><input class="form-field" id="address" name="address" value="88 Starlight Avenue, Hangzhou" required>
+          <label class="field-label" for="notes">Delivery notes <span class="optional">(optional)</span></label><textarea class="form-field notes-field" id="notes" name="notes" placeholder="Apartment, gate code, or other instructions"></textarea>
+          <button type="submit" class="button button-orange place-order" id="placeOrder" disabled>Place order · ¥0.00</button>
+          <p class="secure-note">🔒 Your details are only used to deliver your order.</p>
+        </form>
+      </section>
+    </div>
+    <div class="checkout-bottom"><a class="text-link" href="menu.html">← Continue browsing</a><span>Payments are simulated for this demo.</span></div>
+    <footer>Made with care, delivered with a smile. <span>© Crave & Go</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

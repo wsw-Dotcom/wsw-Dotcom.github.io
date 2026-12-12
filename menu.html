@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf4">
+  <title>Menu | Crave & Go</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">🍜</span><span>Crave <b>& Go</b></span></a>
+    <div class="address"><span>⌖</span><div><small>DELIVERING TO</small><strong>88 Starlight Avenue, Hangzhou</strong></div></div>
+    <nav aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link active" href="menu.html">Menu</a>
+      <a class="nav-link cart-link" href="checkout.html">Cart <span class="nav-count" data-cart-count>0</span></a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <div class="breadcrumbs"><a href="index.html">Home</a><span>›</span><span>Menu</span></div>
+    <section class="menu-banner">
+      <div class="restaurant-avatar">🍜</div>
+      <div><span class="eyebrow dark-eyebrow">NEIGHBORHOOD FAVORITE</span><h1>Little Alley Noodles</h1><p>Hand-pulled noodles, slow-simmered broths, made fresh every day.</p><div class="restaurant-details"><span class="rating">★ 4.8</span><span>⏱ 20–25 min</span><span>Delivery ¥1</span><span>Free delivery over ¥40</span></div></div>
+    </section>
+    <div class="menu-heading"><div><span class="eyebrow dark-eyebrow">COOKED TO ORDER</span><h2>Our menu</h2></div><span class="muted">Add your favorites to the cart</span></div>
+    <section class="menu-grid" aria-label="Food menu">
+      <article class="menu-item" data-category="noodles"><div class="dish-art dish-1">🍜</div><div class="dish-copy"><span class="dish-tag">CUSTOMER FAVORITE</span><h3>Signature Beef Noodle Soup</h3><p>Tender beef, springy noodles, rich slow-cooked broth.</p><div class="dish-bottom"><strong>¥32</strong><button class="add-button" data-name="Signature Beef Noodle Soup" data-price="32" aria-label="Add Signature Beef Noodle Soup to cart">+</button></div></div></article>
+      <article class="menu-item" data-category="noodles"><div class="dish-art dish-2">🍲</div><div class="dish-copy"><span class="dish-tag">A LITTLE SPICY</span><h3>Chili Oil Wontons</h3><p>Hand-folded pork wontons with our house chili oil.</p><div class="dish-bottom"><strong>¥24</strong><button class="add-button" data-name="Chili Oil Wontons" data-price="24" aria-label="Add Chili Oil Wontons to cart">+</button></div></div></article>
+      <article class="menu-item" data-category="comfort"><div class="dish-art dish-3">🥟</div><div class="dish-copy"><span class="dish-tag">MADE FRESH DAILY</span><h3>Pan-Fried Pork Dumplings</h3><p>Golden and crisp on the outside, juicy on the inside.</p><div class="dish-bottom"><strong>¥26</strong><button class="add-button" data-name="Pan-Fried Pork Dumplings" data-price="26" aria-label="Add Pan-Fried Pork Dumplings to cart">+</button></div></div></article>
+      <article class="menu-item" data-category="comfort"><div class="dish-art dish-4">🍚</div><div class="dish-copy"><span class="dish-tag">HEARTY & WARM</span><h3>Braised Pork Rice Bowl</h3><p>Slow-braised pork belly, fluffy rice, and pickled greens.</p><div class="dish-bottom"><strong>¥29</strong><button class="add-button" data-name="Braised Pork Rice Bowl" data-price="29" aria-label="Add Braised Pork Rice Bowl to cart">+</button></div></div></article>
+      <article class="menu-item" data-category="drinks"><div class="dish-art dish-5">🧋</div><div class="dish-copy"><span class="dish-tag">COOL & REFRESHING</span><h3>Brown Sugar Milk Tea</h3><p>Fresh milk, chewy pearls, and house-made brown sugar.</p><div class="dish-bottom"><strong>¥16</strong><button class="add-button" data-name="Brown Sugar Milk Tea" data-price="16" aria-label="Add Brown Sugar Milk Tea to cart">+</button></div></div></article>
+      <article class="menu-item" data-category="dessert"><div class="dish-art dish-6">🍮</div><div class="dish-copy"><span class="dish-tag">SWEET FINISH</span><h3>Silky Egg Custard</h3><p>A delicate, gently sweet steamed custard dessert.</p><div class="dish-bottom"><strong>¥12</strong><button class="add-button" data-name="Silky Egg Custard" data-price="12" aria-label="Add Silky Egg Custard to cart">+</button></div></div></article>
+    </section>
+    <div class="menu-bottom"><a class="button button-outline" href="index.html">← Back to restaurants</a><a class="button button-dark" href="checkout.html">Go to cart <span data-cart-total>¥0.00</span> →</a></div>
+    <footer>Made with care, delivered with a smile. <span>© Crave & Go</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
